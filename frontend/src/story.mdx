@@ -1,0 +1,78 @@
+import { Step } from './Step'
+import { LayerSlider } from './LayerSlider'
+
+<header className="prose" style={{ paddingTop: '6rem', paddingBottom: '2rem' }}>
+
+# Forstår en språkmodell norsk?
+
+</header>
+
+<Step layer={0}>
+
+*«Alle mennesker er født frie og med samme menneskeverd.»*
+
+*«All human beings are born free and equal in dignity and rights.»*
+
+Hvert punkt er ett avsnitt fra FNs menneskerettighetserklæring. Svart er engelsk, hvit er norsk. Strekene forbinder oversettelsespar.
+
+Lag 0: rå inndata. Parene ligger oppå hverandre.
+
+</Step>
+
+<Step layer={5}>
+
+Modellen bygger kontekst. Norsk og engelsk begynner å skille lag.
+
+</Step>
+
+<Step layer={10}>
+
+Språkene er separert, men oversettelsespar holder seg nære hverandre.
+
+Kurven under måler dette: kosinuslikhet mellom ekte par (hel linje) mot tilfeldige par (stiplet).
+
+</Step>
+
+<Step layer={19}>
+
+Gapet er størst her. Modellen skiller oversettelsespar fra tilfeldige par, på tvers av språk.
+
+</Step>
+
+<Step layer={36}>
+
+Gapet krymper. Modellen skifter fokus mot å predikere neste token.
+
+Tversspråklig struktur oppstår i mellomlagene og svekkes mot slutten.
+
+</Step>
+
+---
+
+<section className="prose">
+
+## Utforsk selv
+
+<LayerSlider />
+
+</section>
+
+---
+
+<section className="prose">
+
+## Masteroppgaven
+
+De store språkmodellene produserer samisk på samme nivå som de som faktisk snakker det. Man kan anta at tilnærmet 100% av alle som har samisk som morsmål bor langt unna Silicon Valley, noe som fører med seg en antagelse om at Google ikke tester Gemini-modellen på gode samiske benchmarks. Derfor er det et behov for å kunne evaluere språkforståelsen til modellene uten å faktisk forstå språket selv.
+
+Norsk og engelsk har rikelig med treningsdata. Jeg ser på hva som skjer med lavressursspråk, som nordsamisk, som har en brøkdel av datamengden. Finnes den samme strukturen? Det kan muligens brukes som et mål på om modellen faktisk forstår språket.
+
+</section>
+
+---
+
+<footer className="prose" style={{ paddingBottom: '6rem', color: 'var(--mute)', fontStyle: 'italic' }}>
+
+Ragnhild Devold Abel · UiT
+
+</footer>
